@@ -31,5 +31,5 @@ export default async function parse(ctx: CommandContext<Context>, page: Page) {
 		});
 	});
 
-	setTimeout(parse, 3.6e6);
+	setTimeout(() => parse(ctx, page), 3.6e6);
 }
