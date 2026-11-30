@@ -25,10 +25,6 @@ bot.command("start", async ctx => {
 	browser = await puppeteer.launch({ headless: false });
 	page = await browser.newPage();
 
-	page.on("dialog", dialog => {
-		console.log(dialog.message);
-	});
-
 	setTimeout(parse, 0, ctx, page);
 });
 
